@@ -100,4 +100,4 @@ If you would like to contribute to **ResumeCraft**, please follow these steps:
 
 ## Contact
 
-For any questions or feedback, please reach to me directly  [Abhishek Rajpoot](https://github.com/danielTan8).
+For any questions or feedback, please reach to me directly  [Daniel Tan](https://github.com/danielTan8).
