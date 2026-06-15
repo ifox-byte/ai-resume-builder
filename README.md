@@ -42,7 +42,7 @@
 1. **Clone the Repository**
 
    ```bash
-   git clone https://github.com/danielTan8/ai-resume-builder.git
+   git clone https://github.com/ifox-byte/ai-resume-builder.git
    ```
 
 2. **Navigate to the Project Directory**
@@ -100,4 +100,4 @@ If you would like to contribute to **ResumeCraft**, please follow these steps:
 
 ## Contact
 
-For any questions or feedback, please reach to me directly  [Daniel Tan](https://github.com/danielTan8).
+For any questions or feedback, please reach to me directly  [Daniel Tan](https://github.com/ifox-byte).
